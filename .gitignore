@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Encryption keys and offline payment data
+.mesh-local/
+*.pem
+*.key
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+
+# Editor configuration
+.vscode/
+.idea/

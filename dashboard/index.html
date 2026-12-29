@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relay • UPI Mesh Lab</title><link rel="stylesheet" href="style.css">
+<header><strong><i>↗</i> Relay</strong><span>UPI MESH LAB</span><small>Virtual funds only</small><button hidden id="exit">Sign out</button></header>
+<main>
+<section id="gate"><div><label>LOCAL SIMULATOR</label><h1>One payment.<br>Two bridges.</h1><p>Follow an encrypted packet from your phone to a single ledger entry, one hop at a time.</p></div>
+<form id="login"><h2>Sign in to your lab</h2><p>Use your existing demo credentials.</p>
+<label>Email<input type="email" id="email" value="rishit@example.com" autocomplete="username" required></label>
+<label>Demo password<input id="password" type="password" required autocomplete="current-password"></label>
+<button class="primary">Sign in →</button></form></section>
+<div id="desk" hidden>
+<div class="top"><h2>Payment console</h2><button id="refresh">↻ Refresh</button></div>
+<div class="layout"><aside>
+<section class="wallet"><label>AVAILABLE BALANCE</label><strong id="balance"></strong><select id="account" aria-label="Source account"></select></section>
+<section><label>RECIPIENT</label><h2>Rahul Demo</h2><p>rahul-demo@mesh · HDFC •0001</p>
+<label>Virtual amount in ₹<input id="amount" type="number" min="1" max="100" step="1" value="50"></label>
+<div id="pinbox"><label>Six-digit demo PIN<input id="pin" type="password" maxlength="6" inputmode="numeric" autocomplete="off"></label>
+<p>Authorize once online for up to ₹100. No funds move until upload.</p></div>
+<button class="primary" id="action">Authorize</button><p id="hint"></p></section></aside>
+<section class="map"><div class="top"><h2>Mesh network</h2><span id="phase">Practice</span></div>
+<p>Seven virtual phones · Two bridge uploads</p>
+<svg id="graph" viewBox="0 0 620 302" role="img" aria-label="Sender forwards to Aman and Priya, then Kabir and Neha, then two bridges."></svg>
+<div class="top"><label>Hop limit <select id="ttl"><option>1</option><option>2</option><option selected>3</option><option>4</option></select></label>
+<button id="reset">Reset path</button><button id="step">Next hop →</button></div>
+<div class="stats"><div>Rounds<b id="round"></b></div><div>Bridges reached<b id="reached"></b></div><div>Queue<b id="pending"></b></div></div>
+<p id="trace"></p></section></div>
+<section class="ledger"><div class="top"><h2>Transaction history</h2><small>Latest 50 · INR</small></div>
+<div id="rows"></div></section></div>
+<div id="notice" role="status"></div>
+</main><script src="network.js"></script><script src="ui.js"></script></html>

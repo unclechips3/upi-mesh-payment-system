@@ -1,0 +1,36 @@
+{
+  "name": "upi-mesh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline payment simulation using encrypted mesh networking, Node.js, Express and MongoDB",
+  "main": "start-dashboard.js",
+  "scripts": {
+    "start": "node start-dashboard.js",
+    "dev": "nodemon start-dashboard.js",
+    "test": "node --test verify.test.js offsuite.test.js src/mesh/network.test.js",
+    "test:payments": "node --test payment.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "mesh-networking",
+    "offline-payments",
+    "encryption",
+    "distributed-systems"
+  ],
+  "author": "Rishit Banyal",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.1.0",
+    "nodemon": "3.1.11"
+  }
+}
